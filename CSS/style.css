@@ -1,3 +1,25 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f9fafb;
+    color: #1f2937;
+}
+img {
+max-width: 100%;
+display: block;
+}
+a {
+text-decoration: none;
+}
 .hero{
 padding: 120px 20px;
 text-align: center;
@@ -62,4 +84,60 @@ margin-top: 20px;
     border-radius: 10px;
     text-align: center;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.footer{
+    background-color: #1f2937;
+    color: #fff;
+    padding: 50px 20px;
+}
+.footer h2{
+    margin-bottom: 15px;
+}
+.footer p{
+    margin-bottom: 20px;
+}
+.footer-links{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    padding: 0;
+}
+.footer-links a{
+    color: #fff;
+    text-decoration: none;
+}
+.footer-links a:hover{
+    color: #60a5fa;
+}
+.copyright{
+    font-size: 14px;
+    color: #d1d5db;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: #1f2937;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+nav a:hover{
+    color: #2563eb;
+}
+.logo{
+    color: #2563eb;
+    font-size: 30px;
+    font-weight: bold;
 }
